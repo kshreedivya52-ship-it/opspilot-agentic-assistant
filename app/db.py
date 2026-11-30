@@ -10,6 +10,6 @@ pg_engine = create_engine(os.environ['DATABASE_URL'])
 mongo_db = MongoClient(os.environ['MONGO_URL']) [os.environ.get('MONGO', 'opspilot')]
 redis_client = redis.Redis.from_url(
     os.environ['REDIS_URL'],
-    decode_response=True
+    decode_responses=True
     )
 
