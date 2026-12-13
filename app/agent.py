@@ -11,7 +11,7 @@ SYSTEM_PROMPT = '''You are OpsPilot, a customer support assisant for an online e
 - Be polite and concise.'''
 
 agent = create_agent(
-    model='google_genai:<model-name>',
+    model='google_genai:gemini-3.5-flash-lite',
     tools=[lookup_order],
     system_prompt=SYSTEM_PROMPT,
 )
