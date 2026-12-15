@@ -6,7 +6,7 @@ response = agent.invoke({
     "messages": [
         {
             "role": "user",
-            "content": "Check order ID 999999"
+            "content": "I want a refund for order 5 because the product is defective."
         }
     ]
 })
