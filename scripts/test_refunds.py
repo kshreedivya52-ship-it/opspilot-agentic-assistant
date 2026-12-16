@@ -12,7 +12,7 @@ order_id = 1001
 order = get_order(order_id)
 
 if not order:
-    print("Order not found")
+    print("Order not found !")
 
 else:
     print("\n--- ORDER DETAILS ---")

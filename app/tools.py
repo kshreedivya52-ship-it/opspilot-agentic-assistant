@@ -28,7 +28,7 @@ def policy_decision(order, refunded):
 
 @tool
 def lookup_order(order_id: int) -> str:
-    '''Look up one customer order by its numeric order ID.'''
+    '''Look up one customer order by its numeric form order ID.'''
     order = get_order(order_id)
     return str(dict(order)) if order else 'No order found with ID' + str(order_id)
 
